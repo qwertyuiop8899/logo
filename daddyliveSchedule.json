@@ -1,5 +1,31 @@
 {
     "Friday 18th Dec 2026 - Schedule Time UK GMT": {
+        "PPV Events": [
+            {
+                "time": "20:00",
+                "event": "2026 Snocross National at Mt. Zion",
+                "channels": [
+                    {
+                        "channel_name": "Floracing",
+                        "channel_id": "180"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5041"
+                    }
+                ]
+            },
+            {
+                "time": "21:00",
+                "event": "PBR Ride Pass :",
+                "channels": [
+                    {
+                        "channel_name": "Floracing",
+                        "channel_id": "5042"
+                    }
+                ]
+            }
+        ],
         "Upcoming Events": [
             {
                 "time": "08:30",
@@ -440,6 +466,22 @@
                     {
                         "channel_name": "Paramount+",
                         "channel_id": "152"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210"
+                    }
+                ]
+            }
+        ],
+        "English National League \u26bd": [
+            {
+                "time": "19:45",
+                "event": "\u26bd English National League : AFC Fylde vs Southend",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211"
                     }
                 ]
             }
@@ -990,6 +1032,10 @@
                     {
                         "channel_name": "Sky Sport Calcio IT",
                         "channel_id": "3047"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
                     }
                 ]
             },
@@ -1186,6 +1232,10 @@
                     {
                         "channel_name": "Blue Sport 1 Live",
                         "channel_id": "9"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1234"
                     }
                 ]
             },
@@ -1196,6 +1246,10 @@
                     {
                         "channel_name": "Blue Sport 2 Live",
                         "channel_id": "10"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1233"
                     }
                 ]
             },
@@ -1206,6 +1260,104 @@
                     {
                         "channel_name": "Blue Sport 3 Live",
                         "channel_id": "11"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1232"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "\u26bd Dutch Eerste Divisie : Dutch Eerste Divisie Simulcast",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1244"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "\u26bd Dutch Eerste Divisie : Waalwijk vs Jong Ajax",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1246"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6004"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "\u26bd Dutch Eerste Divisie : NAC Breda vs Roda",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1247"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6005"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "\u26bd Dutch Eerste Divisie : Maastricht vs Top Oss",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1248"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6006"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "\u26bd Dutch Eerste Divisie : Jong PSV vs Eindhoven FC",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1249"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6007"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "\u26bd Dutch Eerste Divisie : Dordrecht vs FC Den Bosch",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1252"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6008"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "\u26bd Dutch Eerste Divisie : Helmond vs Jong AZ",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1250"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6009"
                     }
                 ]
             },
@@ -1218,8 +1370,16 @@
                         "channel_id": "386"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1245"
+                    },
+                    {
                         "channel_name": "ESPN 2 NL",
                         "channel_id": "3088"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6001"
                     }
                 ]
             },
@@ -1230,6 +1390,14 @@
                     {
                         "channel_name": "ESPN 3 NL",
                         "channel_id": "888"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1253"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6002"
                     }
                 ]
             },
@@ -1240,6 +1408,14 @@
                     {
                         "channel_name": "ESPN 4 NL",
                         "channel_id": "12"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1251"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6003"
                     }
                 ]
             },
@@ -1262,6 +1438,10 @@
                         "channel_id": "713"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1239"
+                    },
+                    {
                         "channel_name": "beIN SPORTS USA",
                         "channel_id": "425"
                     },
@@ -1282,6 +1462,10 @@
                     {
                         "channel_name": "beIN Sports HD 5",
                         "channel_id": "95"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1240"
                     }
                 ]
             },
@@ -1292,6 +1476,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "68"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1243"
                     }
                 ]
             },
@@ -1302,6 +1490,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "69"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1242"
                     }
                 ]
             },
@@ -1310,8 +1502,8 @@
                 "event": "\u26bd Switzerland - Challenge League : Aarau \ud83c\udde8\ud83c\udded vs Winterthur \ud83c\udde8\ud83c\udded",
                 "channels": [
                     {
-                        "channel_name": "Blue Sport D 1",
-                        "channel_id": "1"
+                        "channel_name": "Blue Sport D 1 (CH-1)  Event SD Stream",
+                        "channel_id": "1254"
                     }
                 ]
             },
@@ -1322,6 +1514,10 @@
                     {
                         "channel_name": "BBC Scotland",
                         "channel_id": "13"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     }
                 ]
             },
@@ -1332,6 +1528,10 @@
                     {
                         "channel_name": "Sky Sport Bundesliga 1",
                         "channel_id": "558"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
                     },
                     {
                         "channel_name": "NBC UNIVERSO",
@@ -1420,6 +1620,18 @@
                     {
                         "channel_name": "Sky Sport Bundesliga 1",
                         "channel_id": "3011"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5012"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4008"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001"
                     }
                 ]
             },
@@ -1482,6 +1694,10 @@
                         "channel_id": "756"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208"
+                    },
+                    {
                         "channel_name": "DAZN Italia",
                         "channel_id": "76"
                     },
@@ -1502,6 +1718,10 @@
                     {
                         "channel_name": "Paramount+",
                         "channel_id": "77"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1209"
                     },
                     {
                         "channel_name": "TNT Sports 3 UK",
@@ -1606,6 +1826,18 @@
                     {
                         "channel_name": "DAZN IT",
                         "channel_id": "3047"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5013"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4009"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002"
                     }
                 ]
             },
@@ -1626,6 +1858,10 @@
                     {
                         "channel_name": "beIN Sports MAX 6 France",
                         "channel_id": "496"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1259"
                     }
                 ]
             },
@@ -1636,6 +1872,10 @@
                     {
                         "channel_name": "beIN Sports MAX 8 France",
                         "channel_id": "498"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1258"
                     }
                 ]
             },
@@ -1646,6 +1886,10 @@
                     {
                         "channel_name": "beIN Sports MAX 4 France",
                         "channel_id": "494"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1257"
                     },
                     {
                         "channel_name": "Sportdigital FUSSBALL",
@@ -1664,6 +1908,10 @@
                     {
                         "channel_name": "beIN Sports MAX 7 France",
                         "channel_id": "497"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1256"
                     },
                     {
                         "channel_name": "\u0160TV 2 Slovenia",
@@ -1686,6 +1934,10 @@
                     {
                         "channel_name": "beIN Sports MAX 5 France",
                         "channel_id": "495"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1255"
                     }
                 ]
             },
@@ -1696,6 +1948,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "105"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212"
                     },
                     {
                         "channel_name": "DAZN Belgium",
@@ -1710,6 +1966,10 @@
                     {
                         "channel_name": "Sky Sports Football UK",
                         "channel_id": "35"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1260"
                     },
                     {
                         "channel_name": "Sky Sports Main Event",
@@ -1778,6 +2038,18 @@
                     {
                         "channel_name": "Sky Sports Football UK",
                         "channel_id": "3004"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4001"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2003"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5040"
                     }
                 ]
             },
@@ -1788,6 +2060,10 @@
                     {
                         "channel_name": "beIN Sports 1 France",
                         "channel_id": "116"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1261"
                     },
                     {
                         "channel_name": "beIN Sports 1 France",
@@ -1802,6 +2078,10 @@
                     {
                         "channel_name": "Canal+ Foot France",
                         "channel_id": "463"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1264"
                     }
                 ]
             },
@@ -2546,6 +2826,10 @@
                         "channel_id": "113"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
+                    },
+                    {
                         "channel_name": "ESPN Deportes",
                         "channel_id": "375"
                     }
@@ -2774,6 +3058,10 @@
                         "channel_id": "17"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1231"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto 3 Spain",
                         "channel_id": "106"
                     },
@@ -2810,6 +3098,10 @@
                     {
                         "channel_name": "Magenta Sport 318",
                         "channel_id": "18"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1241"
                     },
                     {
                         "channel_name": "M+ Baloncesto 5 Spain",
@@ -2856,6 +3148,10 @@
                         "channel_id": "20"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto 4 Spain",
                         "channel_id": "30"
                     },
@@ -2890,6 +3186,10 @@
                         "channel_id": "21"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto 2 Spain",
                         "channel_id": "108"
                     },
@@ -2922,6 +3222,10 @@
                     {
                         "channel_name": "Magenta Sport 315",
                         "channel_id": "22"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213"
                     },
                     {
                         "channel_name": "M+ Baloncesto Spain",
@@ -4020,6 +4324,10 @@
                         "channel_id": "1033"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
+                    },
+                    {
                         "channel_name": "Arena 4 Premium Serbia",
                         "channel_id": "160"
                     },
@@ -4122,7 +4430,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "17:43",
+                "time": "20:07",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -4132,7 +4440,7 @@
                 ]
             },
             {
-                "time": "17:43",
+                "time": "20:07",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -4468,6 +4776,10 @@
                     {
                         "channel_name": "TV4 Hockey Sweden",
                         "channel_id": "700"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
                     }
                 ]
             },
@@ -5228,6 +5540,10 @@
                     {
                         "channel_name": "Canal+ Live 6 France",
                         "channel_id": "162"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1235"
                     }
                 ]
             },
@@ -5238,6 +5554,10 @@
                     {
                         "channel_name": "Canal+ Live 4 France",
                         "channel_id": "163"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1238"
                     }
                 ]
             },
@@ -5248,6 +5568,10 @@
                     {
                         "channel_name": "Canal+ Live 3 France",
                         "channel_id": "164"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1236"
                     }
                 ]
             },
@@ -5258,6 +5582,10 @@
                     {
                         "channel_name": "Canal+ Live 5 France",
                         "channel_id": "165"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1237"
                     }
                 ]
             },
@@ -5280,6 +5608,10 @@
                         "channel_id": "451"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1215"
+                    },
+                    {
                         "channel_name": "S4C UK",
                         "channel_id": "670"
                     },
@@ -5298,6 +5630,10 @@
                         "channel_id": "550"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214"
+                    },
+                    {
                         "channel_name": "SuperSport Rugby",
                         "channel_id": "421"
                     }
@@ -5310,6 +5646,10 @@
                     {
                         "channel_name": "TNT Sports 1 UK",
                         "channel_id": "31"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1254"
                     },
                     {
                         "channel_name": "Sky Sport 2 NZ",
@@ -5332,6 +5672,10 @@
                     {
                         "channel_name": "Canal+ Sport France",
                         "channel_id": "122"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1262"
                     }
                 ]
             },
@@ -5342,6 +5686,10 @@
                     {
                         "channel_name": "Canal+ Live 2 France",
                         "channel_id": "166"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1263"
                     }
                 ]
             }
