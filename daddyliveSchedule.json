@@ -5099,7 +5099,7 @@
                     },
                     {
                         "channel_name": "DAZN4 Spain",
-                        "channel_id": "48"
+                        "channel_id": "448"
                     },
                     {
                         "channel_name": "Event SD Stream",
@@ -6118,12 +6118,32 @@
                         "channel_id": "4"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    },
+                    {
                         "channel_name": "FOXNY USA",
                         "channel_id": "768"
                     },
                     {
                         "channel_name": "FOX USA",
                         "channel_id": "54"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5020"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5049"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4038"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5068"
                     }
                 ]
             },
@@ -6134,6 +6154,10 @@
                     {
                         "channel_name": "NFL Sunday Ticket",
                         "channel_id": "17"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
                     },
                     {
                         "channel_name": "TSN1",
@@ -6174,6 +6198,22 @@
                     {
                         "channel_name": "beIN SPORTS English 2",
                         "channel_id": "90"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5021"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5050"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4040"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5069"
                     }
                 ]
             },
@@ -6184,6 +6224,10 @@
                     {
                         "channel_name": "NFL Sunday Ticket",
                         "channel_id": "19"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
                     },
                     {
                         "channel_name": "Channel 5 UK",
@@ -6244,6 +6288,22 @@
                     {
                         "channel_name": "5 Live Israel",
                         "channel_id": "146"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5022"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5051"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4039"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5061"
                     }
                 ]
             },
@@ -8540,7 +8600,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "19:35",
+                "time": "21:37",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -8550,7 +8610,7 @@
                 ]
             },
             {
-                "time": "19:35",
+                "time": "21:37",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
