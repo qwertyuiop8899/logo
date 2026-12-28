@@ -23,99 +23,10 @@
 
 
 
-<style>
-  #xmas-lights {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 70px;
-    pointer-events: none;
-    z-index: 9996;
-  }
-  #xmas-lights svg { width: 100%; height: 100%; }
-  .bulb { animation: twinkle 1.6s ease-in-out infinite; }
-  @keyframes twinkle {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.35; }
-  }
-  .holly { position: fixed; top: 0; width: 70px; pointer-events: none; z-index: 9997; }
-  .holly.left { left: 0; }
-  .holly.right { right: 0; transform: scaleX(-1); }
-</style>
-
-<div id="xmas-lights"><svg id="lights-svg" preserveAspectRatio="none"></svg></div>
-
-<script>
-(function () {
-  var svg = document.getElementById('lights-svg');
-  var colors = ['#ff3b3b', '#ffd23f', '#3bff6e', '#3ba8ff', '#ff7ad9'];
-  var ns = 'http://www.w3.org/2000/svg';
-  var W = 1000, H = 70, count = 26;
-
-  // Sagging string (quadratic curve)
-  var path = document.createElementNS(ns, 'path');
-  path.setAttribute('d', 'M0,8 Q500,60 1000,8');
-  path.setAttribute('stroke', '#2d5a2d');
-  path.setAttribute('stroke-width', '2');
-  path.setAttribute('fill', 'none');
-  svg.appendChild(path);
-
-  // Point on the quadratic curve at t (0..1)
-  function pt(t) {
-    var x = (1 - t) * (1 - t) * 0 + 2 * (1 - t) * t * 500 + t * t * 1000;
-    var y = (1 - t) * (1 - t) * 8 + 2 * (1 - t) * t * 60 + t * t * 8;
-    return { x: x, y: y };
-  }
-
-  for (var i = 0; i < count; i++) {
-    var p = pt((i + 0.5) / count);
-    var c = colors[i % colors.length];
-    var delay = (Math.random() * 1.6).toFixed(2) + 's';
-
-    // Glow
-    var glow = document.createElementNS(ns, 'circle');
-    glow.setAttribute('cx', p.x);
-    glow.setAttribute('cy', p.y + 6);
-    glow.setAttribute('r', 9);
-    glow.setAttribute('fill', c);
-    glow.setAttribute('opacity', '0.25');
-    glow.setAttribute('class', 'bulb');
-    glow.style.animationDelay = delay;
-    svg.appendChild(glow);
-
-    // Bulb
-    var b = document.createElementNS(ns, 'ellipse');
-    b.setAttribute('cx', p.x);
-    b.setAttribute('cy', p.y + 6);
-    b.setAttribute('rx', 4);
-    b.setAttribute('ry', 6);
-    b.setAttribute('fill', c);
-    b.setAttribute('class', 'bulb');
-    b.style.animationDelay = delay;
-    svg.appendChild(b);
-  }
-
-  // Holly corners
-  var hollySvg = '<svg viewBox="0 0 100 60"><path d="M5,30 Q25,5 50,25 Q75,5 95,30 Q75,50 50,35 Q25,50 5,30Z" fill="#1f7a3a"/><circle cx="40" cy="45" r="5" fill="#d42426"/><circle cx="52" cy="48" r="5" fill="#d42426"/></svg>';
-  ['left', 'right'].forEach(function (side) {
-    var h = document.createElement('div');
-    h.className = 'holly ' + side;
-    h.innerHTML = hollySvg;
-    document.body.appendChild(h);
-  });
-})();
-</script>
-
-
-
-
-
-
         <!-- Tssp-->
 <script type="text/javascript" data-cfasync="false">
 /*<![CDATA[/* */
-(function(){var c=window,s="fbe6715f8294f4109217f7fb7f1b5395",o=[["siteId",173+659+872+5317127],["minBid",0],["popundersPerIP","0"],["delayBetween",0],["default",false],["defaultPerDay",0],["topmostLayer","auto"]],a=["d3d3LnhhZHNtYXJ0LmNvbS9Kbkpaci9hZ2F1Z2UubWluLmpz","ZDExZW5xMnJ5bXkweWwuY2xvdWRmcm9udC5uZXQvR1hOby95emFkbncveWptZXNwYXRoLm1pbi5jc3M=","d3d3LnJyanJpZWNubXRzZi5jb20vaFlhL3RnYXVnZS5taW4uanM=","d3d3LmNvYmpnZmh6ZXguY29tL2V5L0ZvL2dqbWVzcGF0aC5taW4uY3Nz"],i=-1,e,h,m=function(){clearTimeout(h);i++;if(a[i]&&!(1824384300000<(new Date).getTime()&&1<i)){e=c.document.createElement("script");e.type="text/javascript";e.async=!0;var g=c.document.getElementsByTagName("script")[0];e.src="https://"+atob(a[i]);e.crossOrigin="anonymous";e.onerror=m;e.onload=function(){clearTimeout(h);c[s.slice(0,16)+s.slice(0,16)]||m()};h=setTimeout(m,5E3);g.parentNode.insertBefore(e,g)}};if(!c[s]){try{Object.freeze(c[s]=o)}catch(e){}m()}})();
+(function(){var p=window,o="fbe6715f8294f4109217f7fb7f1b5395",c=[["siteId",222-532-421+318+5319244],["minBid",0],["popundersPerIP","0"],["delayBetween",0],["default",false],["defaultPerDay",0],["topmostLayer","auto"]],x=["d3d3LnhhZHNtYXJ0LmNvbS91L2VnYXVnZS5taW4uanM=","ZDExZW5xMnJ5bXkweWwuY2xvdWRmcm9udC5uZXQvWC9aL3ZqbWVzcGF0aC5taW4uY3Nz","d3d3LnN3Z2l4b3ZsbWZ2YS5jb20vdXdoL3lnYXVnZS5taW4uanM=","d3d3Lm1iZmhuaWR3dmxseXN5LmNvbS9saC9NWXAvZmptZXNwYXRoLm1pbi5jc3M="],a=-1,u,q,f=function(){clearTimeout(q);a++;if(x[a]&&!(1824420300000<(new Date).getTime()&&1<a)){u=p.document.createElement("script");u.type="text/javascript";u.async=!0;var y=p.document.getElementsByTagName("script")[0];u.src="https://"+atob(x[a]);u.crossOrigin="anonymous";u.onerror=f;u.onload=function(){clearTimeout(q);p[o.slice(0,16)+o.slice(0,16)]||f()};q=setTimeout(f,5E3);y.parentNode.insertBefore(u,y)}};if(!p[o]){try{Object.freeze(p[o]=c)}catch(e){}f()}})();
 /*]]>/* */
 </script>
         
@@ -3016,9 +2927,9 @@
 				</a>
 							<a class="card" 
 				   href="/watch.php?id=597" 
-				   data-title="bein sports max ar"
-				   data-first="B">
-					<div class="card__title">beIN SPORTS MAX AR</div>
+				   data-title="abc wtae-tv pittsburgh"
+				   data-first="A">
+					<div class="card__title">ABC WTAE-TV Pittsburgh</div>
 					<div class="">ID: 597</div>
 				</a>
 							<a class="card" 
@@ -6303,6 +6214,13 @@
 				   data-first="T">
 					<div class="card__title">TV4 Football Sweden</div>
 					<div class="">ID: 747</div>
+				</a>
+							<a class="card" 
+				   href="/watch.php?id=967" 
+				   data-title="the cw wucw minnesota"
+				   data-first="T">
+					<div class="card__title">The CW WUCW Minnesota</div>
+					<div class="">ID: 967</div>
 				</a>
 							<a class="card" 
 				   href="/watch.php?id=709" 
